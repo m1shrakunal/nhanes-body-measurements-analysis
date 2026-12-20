@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 412" width="1200" height="412" role="img" aria-label="NumPy OLS Performance, VIF, and log-weight Check">
+  <title>NumPy OLS Performance, VIF, and log-weight Check</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="55%" stop-color="#0d192c"/>
+      <stop offset="100%" stop-color="#132138"/>
+    </linearGradient>
+    <linearGradient id="gMale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="gFemale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d55e00"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="gEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="gRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="gTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="glowMale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowFemale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="410.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="412" fill="url(#bgGrad)"/>
+    
+    <circle cx="200" cy="60" r="200" fill="url(#glowMale)"/>
+    <circle cx="1010" cy="300" r="200" fill="url(#glowFemale)"/>
+
+    <text x="40" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">NumPy OLS Weight Models &amp; Honest log(weight) Check</text>
+    <text x="40" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8">Independent 80/20 splits (seed=42, np.linalg.lstsq) — high R² is expected &amp; collinearity (VIF up to 7.01) is reported</text>
+
+    <!-- Left Card -->
+    <rect x="34" y="80" width="594" height="312" rx="14" fill="#0b1728" fill-opacity="0.78" stroke="#223a5a" stroke-width="1.2"/>
+    <text x="52" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.9" fill="#cbd5e1">TRAIN vs. TEST PERFORMANCE (NO OVERFITTING)</text>
+
+    <!-- Female KPI box -->
+    <rect x="52" y="116" width="272" height="90" rx="10" fill="#1b1821" stroke="#fb923c" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="68" y="137" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="800" fill="#fb923c">FEMALE  (n_tr=3,376 · n_te=845)</text>
+    <text x="68" y="160" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.0" font-weight="700" fill="#f8fafc">R²:  0.9603 Tr  →  0.9656 Te</text>
+    <text x="68" y="180" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.6" fill="#cbd5e1">RMSE: 4.301 Tr  →  3.967 kg Te</text>
+    <text x="68" y="197" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#94a3b8">Intercept (train mean): 77.22 kg</text>
+
+    <!-- Male KPI box -->
+    <rect x="338" y="116" width="272" height="90" rx="10" fill="#0d1e30" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="354" y="137" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="800" fill="#38bdf8">MALE  (n_tr=3,264 · n_te=817)</text>
+    <text x="354" y="160" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.0" font-weight="700" fill="#f8fafc">R²:  0.9664 Tr  →  0.9661 Te</text>
+    <text x="354" y="180" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.6" fill="#cbd5e1">RMSE: 3.939 Tr  →  3.891 kg Te</text>
+    <text x="354" y="197" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#94a3b8">Intercept (train mean): 88.62 kg</text>
+
+    <text x="52" y="229" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="700" letter-spacing="0.8" fill="#cbd5e1">MULTICOLLINEARITY (VIF) &amp; STD. β (kg per +1 SD)</text>
+    <line x1="337.0" y1="246" x2="337.0" y2="358" stroke="#fbbf24" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.78"/>
+    <text x="337.0" y="241" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8.8" font-weight="700" fill="#fbbf24">VIF=5</text>
+    <text x="180" y="259" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="600" fill="#cbd5e1">Standing Height</text><rect x="192" y="248" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="248" width="30.7" height="7.5" rx="3.5" fill="#fb923c"/><rect x="192" y="257" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="257" width="33.6" height="7.5" rx="3.5" fill="#38bdf8"/><text x="436" y="260" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#cbd5e1">F:1.06  M:1.16</text><text x="606" y="260" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#94a3b8">β 3.94/4.14</text><text x="180" y="287" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="600" fill="#cbd5e1">Arm Circumference</text><rect x="192" y="276" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="276" width="129.6" height="7.5" rx="3.5" fill="#fb923c"/><rect x="192" y="285" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="285" width="99.5" height="7.5" rx="3.5" fill="#38bdf8"/><text x="436" y="288" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#cbd5e1">F:4.47  M:3.43</text><text x="606" y="288" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#94a3b8">β 6.44/6.53</text><text x="180" y="315" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="600" fill="#cbd5e1">Waist Circumference</text><rect x="192" y="304" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="304" width="165.9" height="7.5" rx="3.5" fill="#fb923c"/><rect x="192" y="313" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="313" width="155.4" height="7.5" rx="3.5" fill="#38bdf8"/><text x="436" y="316" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#fbbf24">F:5.72  M:5.36</text><text x="606" y="316" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#94a3b8">β 5.02/7.06</text><text x="180" y="343" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="600" fill="#cbd5e1">Hip Circumference</text><rect x="192" y="332" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="332" width="196.3" height="7.5" rx="3.5" fill="#fb923c"/><rect x="192" y="341" width="232" height="7.5" rx="3.5" fill="#18273e"/><rect x="192" y="341" width="203.3" height="7.5" rx="3.5" fill="#38bdf8"/><text x="436" y="344" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#fbbf24">F:6.77  M:7.01</text><text x="606" y="344" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#94a3b8">β 9.49/7.17</text>
+    <text x="52" y="381" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.4" fill="#94a3b8">Hip &amp; Waist VIF &gt; 5 → β weights reflect shared variance, not causal effects.</text>
+
+    <!-- Right Card -->
+    <rect x="648" y="80" width="518" height="312" rx="14" fill="#0b1728" fill-opacity="0.78" stroke="#223a5a" stroke-width="1.2"/>
+    <text x="666" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.9" fill="#cbd5e1">FOLLOW-UP EXPERIMENT: LINEAR vs. log(weight) (B4.3)</text>
+    <text x="666" y="121" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#94a3b8">Same splits — honest negative finding: log transform did NOT beat linear OLS in kg.</text>
+    <text x="666" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="700" fill="#34d399">log-scale R²: 0.9636 (F) · 0.9643 (M) — vs Linear: 0.9656 (F) · 0.9661 (M)</text>
+    <rect x="666" y="158" width="484" height="42" rx="9" fill="#0e1c30" stroke="#34d399" stroke-opacity="0.5" stroke-width="1"/><text x="682" y="174" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#f8fafc">SD Ratio (log scale)</text><text x="682" y="191" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#fb923c">F: 2.03× → 1.20×</text><text x="900" y="191" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#38bdf8">M: 2.32× → 1.13×</text><rect x="1056" y="165" width="82" height="17" rx="8.5" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.65" stroke-width="0.9"/><text x="1097.0" y="177" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="800" fill="#34d399">IMPROVED</text><rect x="666" y="208" width="484" height="42" rx="9" fill="#0e1c30" stroke="#fb7185" stroke-opacity="0.5" stroke-width="1"/><text x="682" y="224" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#f8fafc">Test RMSE (kg, back-tf)</text><text x="682" y="241" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#fb923c">F: 3.967 → 4.404 (+0.44)</text><text x="900" y="241" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#38bdf8">M: 3.891 → 4.235 (+0.34)</text><rect x="1056" y="215" width="82" height="17" rx="8.5" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.65" stroke-width="0.9"/><text x="1097.0" y="227" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fb7185">WORSE</text><rect x="666" y="258" width="484" height="42" rx="9" fill="#0e1c30" stroke="#fb7185" stroke-opacity="0.5" stroke-width="1"/><text x="682" y="274" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#f8fafc">Quad R² (resid, back-tf)</text><text x="682" y="291" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#fb923c">F: 0.1453 → 0.3038</text><text x="900" y="291" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#38bdf8">M: 0.1371 → 0.2477</text><rect x="1034" y="265" width="104" height="17" rx="8.5" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.65" stroke-width="0.9"/><text x="1086.0" y="277" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fb7185">WORSE (inv-U)</text><rect x="666" y="308" width="484" height="42" rx="9" fill="#0e1c30" stroke="#fb7185" stroke-opacity="0.5" stroke-width="1"/><text x="682" y="324" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#f8fafc">SD Ratio (kg, back-tf)</text><text x="682" y="341" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#fb923c">F: 2.03× → 2.81×</text><text x="900" y="341" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#38bdf8">M: 2.32× → 2.58×</text><rect x="1056" y="315" width="82" height="17" rx="8.5" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.65" stroke-width="0.9"/><text x="1097.0" y="327" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fb7185">WORSE</text>
+    <text x="666" y="375" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" fill="#fbbf24">Why report this? Keeping linear OLS is justified by data, not guesswork!</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="410.5" rx="18" fill="none" stroke="#243a59" stroke-width="1.5"/>
+</svg>

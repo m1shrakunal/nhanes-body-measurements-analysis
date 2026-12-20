@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-label="WHO BMI and WHtR Screening Distributions">
+  <title>WHO BMI and WHtR Screening Distributions</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="55%" stop-color="#0d192c"/>
+      <stop offset="100%" stop-color="#132138"/>
+    </linearGradient>
+    <linearGradient id="gMale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="gFemale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d55e00"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="gEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="gRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="gTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="glowMale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowFemale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="382.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="384" fill="url(#bgGrad)"/>
+    
+    <circle cx="260" cy="300" r="200" fill="url(#glowFemale)"/>
+    <circle cx="980" cy="80" r="200" fill="url(#glowMale)"/>
+
+    <text x="40" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">WHO BMI &amp; Waist-to-Height Ratio Screening Distributions</text>
+    <text x="40" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8">Unweighted NHANES 2017–2020 adult sample (n = 4,221 F · 4,081 M) — screening thresholds, NOT diagnoses</text>
+
+    <!-- Left Card -->
+    <rect x="34" y="80" width="596" height="260" rx="14" fill="#0b1728" fill-opacity="0.78" stroke="#223a5a" stroke-width="1.2"/>
+    <text x="52" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.9" fill="#cbd5e1">WHO ADULT BMI CATEGORIES (% OF SAMPLE)</text>
+    <text x="120" y="146" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#e2e8f0">Female</text><rect x="132.0" y="124" width="9.4" height="34" fill="#818cf8" stroke="#0b1728" stroke-width="1.2"/><rect x="141.4" y="124" width="121.8" height="34" fill="#34d399" stroke="#0b1728" stroke-width="1.2"/><text x="202.3" y="145" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="800" fill="#07111e">25.9%</text><rect x="263.2" y="124" width="130.9" height="34" fill="#fbbf24" stroke="#0b1728" stroke-width="1.2"/><text x="328.6" y="145" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="800" fill="#07111e">27.9%</text><rect x="394.1" y="124" width="207.9" height="34" fill="#fb7185" stroke="#0b1728" stroke-width="1.2"/><text x="498.1" y="145" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="800" fill="#07111e">44.2%</text>
+    <text x="120" y="194" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#e2e8f0">Male</text><rect x="132.0" y="172" width="6.8" height="34" fill="#818cf8" stroke="#0b1728" stroke-width="1.2"/><rect x="138.8" y="172" width="116.9" height="34" fill="#34d399" stroke="#0b1728" stroke-width="1.2"/><text x="197.3" y="193" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="800" fill="#07111e">24.9%</text><rect x="255.7" y="172" width="167.5" height="34" fill="#fbbf24" stroke="#0b1728" stroke-width="1.2"/><text x="339.4" y="193" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="800" fill="#07111e">35.6%</text><rect x="423.2" y="172" width="178.8" height="34" fill="#fb7185" stroke="#0b1728" stroke-width="1.2"/><text x="512.6" y="193" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="800" fill="#07111e">38.0%</text>
+    <text x="70" y="229" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="700" fill="#64748b">CATEGORY</text>
+    <text x="305" y="229" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="700" fill="#64748b">FEMALE n (%)</text>
+    <text x="455" y="229" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="700" fill="#64748b">MALE n (%)</text>
+    <text x="594" y="229" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="700" fill="#64748b">F − M (pp)</text>
+    <line x1="52" y1="236" x2="608" y2="236" stroke="#1e2f4a" stroke-width="1"/>
+    <rect x="52" y="241" width="10" height="10" rx="2" fill="#818cf8"/><text x="70" y="250" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#e2e8f0">Underweight</text><text x="305" y="250" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#fb923c">84 (1.99%)</text><text x="455" y="250" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#38bdf8">59 (1.45%)</text><text x="594" y="250" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="700" fill="#fda4af">+0.54 pp</text><rect x="52" y="265" width="10" height="10" rx="2" fill="#34d399"/><text x="70" y="274" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#e2e8f0">Normal</text><text x="305" y="274" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#fb923c">1,094 (25.92%)</text><text x="455" y="274" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#38bdf8">1,015 (24.87%)</text><text x="594" y="274" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="700" fill="#fda4af">+1.05 pp</text><rect x="52" y="289" width="10" height="10" rx="2" fill="#fbbf24"/><text x="70" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#e2e8f0">Overweight</text><text x="305" y="298" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#fb923c">1,176 (27.86%)</text><text x="455" y="298" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#38bdf8">1,454 (35.63%)</text><text x="594" y="298" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="700" fill="#7dd3fc">-7.77 pp</text><rect x="52" y="313" width="10" height="10" rx="2" fill="#fb7185"/><text x="70" y="322" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#e2e8f0">Obese</text><text x="305" y="322" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#fb923c">1,867 (44.23%)</text><text x="455" y="322" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" fill="#38bdf8">1,553 (38.05%)</text><text x="594" y="322" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="700" fill="#fda4af">+6.18 pp</text>
+
+    <!-- Right Card -->
+    <rect x="652" y="80" width="514" height="260" rx="14" fill="#0b1728" fill-opacity="0.78" stroke="#223a5a" stroke-width="1.2"/>
+    <text x="670" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.9" fill="#cbd5e1">WAIST-TO-HEIGHT RATIO (WHtR ≥ 0.5 THRESHOLD)</text>
+    <rect x="670" y="116" width="12" height="9" rx="2" fill="#fb923c"/>
+    <text x="687" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" fill="#cbd5e1">Elevated (≥ 0.5) · Female</text>
+    <rect x="836" y="116" width="12" height="9" rx="2" fill="#38bdf8"/>
+    <text x="853" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" fill="#cbd5e1">Elevated (≥ 0.5) · Male</text>
+    <rect x="992" y="116" width="12" height="9" rx="2" fill="#1e3a5f"/>
+    <text x="1009" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" fill="#94a3b8">Below 0.5</text>
+    
+    <text x="756" y="172" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#e2e8f0">Female</text>
+    <rect x="768" y="150" width="305.0" height="34" rx="5" fill="url(#gFemale)"/>
+    <rect x="1075.0" y="150" width="53.0" height="34" rx="5" fill="#1e3a5f"/>
+    <text x="919.2" y="171" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.6" font-weight="800" fill="#07111e">84.72% (3,576)</text>
+    <text x="1100.3" y="171" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#cbd5e1">15.3%</text>
+
+    <text x="756" y="224" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#e2e8f0">Male</text>
+    <rect x="768" y="202" width="294.3" height="34" rx="5" fill="url(#gMale)"/>
+    <rect x="1064.3" y="202" width="63.7" height="34" rx="5" fill="#1e3a5f"/>
+    <text x="915.6" y="223" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.6" font-weight="800" fill="#07111e">81.74% (3,336)</text>
+    <text x="1095.2" y="223" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#cbd5e1">18.3%</text>
+
+    <rect x="680" y="256" width="468" height="72" rx="10" fill="#0f2036" stroke="#223a5a" stroke-width="1"/>
+    <text x="698" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#e2e8f0">WHtR Screening Split (&lt; 0.5 vs ≥ 0.5)</text>
+    <text x="698" y="299" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.4" fill="#fb923c">Female below 0.5:   645 (15.28%)  ·  Elevated: 3,576 (84.72%)</text>
+    <text x="698" y="317" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.4" fill="#38bdf8">Male below 0.5:     745 (18.26%)  ·  Elevated: 3,336 (81.74%)</text>
+    
+
+    <!-- Bottom disclaimer bar -->
+    <rect x="34" y="348" width="1132" height="27" rx="8" fill="#2a1f0a" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="50" y="365" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="700" fill="#fbbf24">Caveat:</text>
+    <text x="100" y="365" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.6" fill="#fde68a">NHANES complex survey weights are NOT applied — figures represent this unweighted sample only, not official U.S. national prevalence.</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="382.5" rx="18" fill="none" stroke="#243a59" stroke-width="1.5"/>
+</svg>

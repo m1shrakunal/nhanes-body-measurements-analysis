@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="NHANES Modular Architecture Diagram">
+  <title>NHANES Modular Architecture Diagram</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="55%" stop-color="#0d192c"/>
+      <stop offset="100%" stop-color="#132138"/>
+    </linearGradient>
+    <linearGradient id="gMale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="gFemale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d55e00"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="gEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="gRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="gTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="glowMale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowFemale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="324.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="326" fill="url(#bgGrad)"/>
+    
+    <circle cx="160" cy="80" r="210" fill="url(#glowMale)"/>
+    <circle cx="1040" cy="240" r="210" fill="url(#glowEmerald)"/>
+
+    <text x="40" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">Modular First-Principles Architecture (Zero scikit-learn)</text>
+    <text x="40" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8">Shared Python core powers both the reproducible Capstone 1 notebook and the tested 4-tab Streamlit app</text>
+
+    <rect x="52" y="72" width="424" height="20" rx="10" fill="#162840"/>
+    <text x="65" y="86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" letter-spacing="0.8" fill="#7dd3fc">CORE PIPELINE  &#xB7;  data/ + src/ + capstone1_nhanes_body_analysis.ipynb</text>
+    <rect x="52" y="98" width="200" height="74" rx="12" fill="#0f1d33" stroke="#818cf8" stroke-opacity="0.72" stroke-width="1.5"/><rect x="66" y="98" width="172" height="3.5" rx="2" fill="#818cf8"/><text x="152.0" y="127" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="800" fill="#f8fafc">CDC NHANES</text><text x="152.0" y="146" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">2017–Mar 2020</text><text x="152.0" y="162" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.0" font-weight="700" fill="#818cf8">8,302 × 7 clean</text><line x1="255" y1="135.0" x2="268" y2="135.0" stroke="#64748b" stroke-width="2"/><polygon points="267,130.0 274,135.0 267,140.0" fill="#94a3b8"/><rect x="276" y="98" width="200" height="74" rx="12" fill="#0f1d33" stroke="#38bdf8" stroke-opacity="0.72" stroke-width="1.5"/><rect x="290" y="98" width="172" height="3.5" rx="2" fill="#38bdf8"/><text x="376.0" y="127" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="800" fill="#f8fafc">src/data.py</text><text x="376.0" y="146" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">Skip 18 # lines</text><text x="376.0" y="162" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.0" font-weight="700" fill="#38bdf8">+BMI, WHtR, WHR</text><line x1="479" y1="135.0" x2="492" y2="135.0" stroke="#64748b" stroke-width="2"/><polygon points="491,130.0 498,135.0 491,140.0" fill="#94a3b8"/><rect x="500" y="98" width="200" height="74" rx="12" fill="#0f1d33" stroke="#fb923c" stroke-opacity="0.72" stroke-width="1.5"/><rect x="514" y="98" width="172" height="3.5" rx="2" fill="#fb923c"/><text x="600.0" y="127" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="800" fill="#f8fafc">src/stats_utils.py</text><text x="600.0" y="146" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">Welch t · d</text><text x="600.0" y="162" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.0" font-weight="700" fill="#fb923c">10k bootstrap CI</text><line x1="703" y1="135.0" x2="716" y2="135.0" stroke="#64748b" stroke-width="2"/><polygon points="715,130.0 722,135.0 715,140.0" fill="#94a3b8"/><rect x="724" y="98" width="200" height="74" rx="12" fill="#0f1d33" stroke="#34d399" stroke-opacity="0.72" stroke-width="1.5"/><rect x="738" y="98" width="172" height="3.5" rx="2" fill="#34d399"/><text x="824.0" y="127" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="800" fill="#f8fafc">src/model.py</text><text x="824.0" y="146" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">np.linalg.lstsq</text><text x="824.0" y="162" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.0" font-weight="700" fill="#34d399">80/20 · VIF</text><line x1="927" y1="135.0" x2="940" y2="135.0" stroke="#64748b" stroke-width="2"/><polygon points="939,130.0 946,135.0 939,140.0" fill="#94a3b8"/><rect x="948" y="98" width="200" height="74" rx="12" fill="#0f1d33" stroke="#fbbf24" stroke-opacity="0.72" stroke-width="1.5"/><rect x="962" y="98" width="172" height="3.5" rx="2" fill="#fbbf24"/><text x="1048.0" y="127" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="800" fill="#f8fafc">Notebook</text><text x="1048.0" y="146" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">np.linalg.svd</text><text x="1048.0" y="162" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.0" font-weight="700" fill="#fbbf24">PCA · log check</text>
+    
+    <line x1="600" y1="173" x2="600" y2="202" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <line x1="600" y1="202" x2="176" y2="202" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <line x1="176" y1="202" x2="176" y2="225" stroke="#38bdf8" stroke-width="1.8"/>
+    <polygon points="171,223 176,231 181,223" fill="#38bdf8"/>
+    
+
+    <rect x="52" y="206" width="290" height="20" rx="10" fill="#162840"/>
+    <text x="65" y="220" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" letter-spacing="0.8" fill="#6ee7b7">APP, GUARDRAILS &amp; QA  &#xB7;  52 OFFLINE TESTS</text>
+    <rect x="52" y="232" width="248" height="72" rx="12" fill="#0f1d33" stroke="#38bdf8" stroke-opacity="0.72" stroke-width="1.5"/><rect x="52" y="247" width="4" height="42" rx="2" fill="#38bdf8"/><text x="70" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.4" font-weight="800" fill="#f8fafc">app.py (4-Tab UI)</text><text x="70" y="277" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">Explore · Compare · Model</text><text x="70" y="293" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#38bdf8">Streamlit 1.60.0</text><line x1="304" y1="268.0" x2="326" y2="268.0" stroke="#64748b" stroke-width="2"/><polygon points="325,263.0 332,268.0 325,273.0" fill="#94a3b8"/><rect x="335" y="232" width="248" height="72" rx="12" fill="#0f1d33" stroke="#fbbf24" stroke-opacity="0.72" stroke-width="1.5"/><rect x="335" y="247" width="4" height="42" rx="2" fill="#fbbf24"/><text x="353" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.4" font-weight="800" fill="#f8fafc">Predictor Guardrails</text><text x="353" y="277" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">INPUT_RANGES + 1–99%</text><text x="353" y="293" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#fbbf24">Extrap. warnings</text><line x1="587" y1="268.0" x2="609" y2="268.0" stroke="#64748b" stroke-width="2"/><polygon points="608,263.0 615,268.0 608,273.0" fill="#94a3b8"/><rect x="618" y="232" width="248" height="72" rx="12" fill="#0f1d33" stroke="#34d399" stroke-opacity="0.72" stroke-width="1.5"/><rect x="618" y="247" width="4" height="42" rx="2" fill="#34d399"/><text x="636" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.4" font-weight="800" fill="#f8fafc">tests/ (52 Tests)</text><text x="636" y="277" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">pytest + AppTest</text><text x="636" y="293" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#34d399">100% offline QA</text><line x1="870" y1="268.0" x2="892" y2="268.0" stroke="#64748b" stroke-width="2"/><polygon points="891,263.0 898,268.0 891,273.0" fill="#94a3b8"/><rect x="901" y="232" width="248" height="72" rx="12" fill="#0f1d33" stroke="#fb923c" stroke-opacity="0.72" stroke-width="1.5"/><rect x="901" y="247" width="4" height="42" rx="2" fill="#fb923c"/><text x="919" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.4" font-weight="800" fill="#f8fafc">Streamlit Cloud</text><text x="919" y="277" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" fill="#cbd5e1">Live Public Demo</text><text x="919" y="293" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#fb923c">Educational only</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="324.5" rx="18" fill="none" stroke="#243a59" stroke-width="1.5"/>
+</svg>

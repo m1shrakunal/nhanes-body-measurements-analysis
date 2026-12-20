@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="NHANES Adult Body Measurements Analysis Banner">
+  <title>NHANES Adult Body Measurements Analysis Banner</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="55%" stop-color="#0d192c"/>
+      <stop offset="100%" stop-color="#132138"/>
+    </linearGradient>
+    <linearGradient id="gMale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="gFemale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d55e00"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="gEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="gRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="gTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="glowMale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowFemale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="324.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="326" fill="url(#bgGrad)"/>
+    
+    <line x1="48" y1="0" x2="48" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="112" y1="0" x2="112" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="176" y1="0" x2="176" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="240" y1="0" x2="240" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="304" y1="0" x2="304" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="368" y1="0" x2="368" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="432" y1="0" x2="432" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="496" y1="0" x2="496" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="560" y1="0" x2="560" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="624" y1="0" x2="624" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="688" y1="0" x2="688" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="752" y1="0" x2="752" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="816" y1="0" x2="816" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="880" y1="0" x2="880" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="944" y1="0" x2="944" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="1008" y1="0" x2="1008" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="1072" y1="0" x2="1072" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="1136" y1="0" x2="1136" y2="326" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="0" y1="48" x2="1200" y2="48" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="0" y1="112" x2="1200" y2="112" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="0" y1="176" x2="1200" y2="176" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="0" y1="240" x2="1200" y2="240" stroke="#192a45" stroke-width="0.7" opacity="0.5"/><line x1="0" y1="304" x2="1200" y2="304" stroke="#192a45" stroke-width="0.7" opacity="0.5"/>
+    <circle cx="180" cy="80" r="240" fill="url(#glowMale)"/>
+    <circle cx="960" cy="180" r="220" fill="url(#glowFemale)"/>
+    <circle cx="520" cy="270" r="190" fill="url(#glowEmerald)"/>
+
+    <rect x="54" y="46" width="416" height="28" rx="14" fill="#0e2238" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="71" cy="60" r="4.5" fill="#34d399"/>
+    <text x="84" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.0" fill="#e2e8f0">CDC NHANES 2017–2020  &#xB7;  PURE NUMPY/SCIPY  &#xB7;  STREAMLIT</text>
+
+    <text x="54" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="45" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">NHANES Adult Body</text>
+    <text x="54" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="45" font-weight="800" fill="url(#gTitle)" letter-spacing="-0.8">Measurements Analysis</text>
+    <text x="54" y="207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.8" font-weight="500" fill="#cbd5e1">No scikit-learn  &#xB7;  np.linalg.lstsq &amp; SVD PCA  &#xB7;  Okabe–Ito visual theme  &#xB7;  Educational demo</text>
+
+    <rect x="54" y="228" width="168" height="56" rx="12" fill="#0b1728" fill-opacity="0.92" stroke="#223a5a" stroke-width="1.2"/><rect x="54" y="241" width="4" height="30" rx="2" fill="#38bdf8"/><text x="68" y="253" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">8,302</text><text x="68" y="271" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.45" fill="#94a3b8">ADULTS · 0 MISSING</text><rect x="234" y="228" width="186" height="56" rx="12" fill="#0b1728" fill-opacity="0.92" stroke="#223a5a" stroke-width="1.2"/><rect x="234" y="241" width="4" height="30" rx="2" fill="#34d399"/><text x="248" y="253" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">0.966</text><text x="248" y="271" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.45" fill="#94a3b8">TEST R² · RMSE ~3.9 kg</text><rect x="432" y="228" width="178" height="56" rx="12" fill="#0b1728" fill-opacity="0.92" stroke="#223a5a" stroke-width="1.2"/><rect x="432" y="241" width="4" height="30" rx="2" fill="#fb923c"/><text x="446" y="253" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">86% / 86%</text><text x="446" y="271" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.45" fill="#94a3b8">2-PC VARIANCE (SVD)</text><rect x="622" y="228" width="164" height="56" rx="12" fill="#0b1728" fill-opacity="0.92" stroke="#223a5a" stroke-width="1.2"/><rect x="622" y="241" width="4" height="30" rx="2" fill="#818cf8"/><text x="636" y="253" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">52 TESTS</text><text x="636" y="271" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.45" fill="#94a3b8">OFFLINE PYTEST + APPTEST</text>
+    
+    <rect x="802" y="54" width="366" height="226" rx="14" fill="#091526" fill-opacity="0.76" stroke="#223a5a" stroke-width="1.2"/>
+    <text x="822" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#94a3b8">ILLUSTRATIVE SHIFT · WEIGHT (d = +0.51)</text>
+    <line x1="827" y1="240" x2="1143" y2="240" stroke="#334155" stroke-width="1.2"/>
+    <path d="M 827.0 235.9 L 831.0 234.9 L 834.9 233.8 L 838.9 232.5 L 842.8 231.0 L 846.8 229.3 L 850.7 227.3 L 854.6 225.0 L 858.6 222.4 L 862.5 219.5 L 866.5 216.2 L 870.5 212.6 L 874.4 208.7 L 878.4 204.4 L 882.3 199.7 L 886.2 194.8 L 890.2 189.5 L 894.1 183.9 L 898.1 178.1 L 902.0 172.2 L 906.0 166.1 L 910.0 159.9 L 913.9 153.8 L 917.9 147.7 L 921.8 141.9 L 925.8 136.3 L 929.7 131.0 L 933.6 126.2 L 937.6 121.9 L 941.5 118.1 L 945.5 115.0 L 949.5 112.7 L 953.4 111.0 L 957.4 110.1 L 961.3 110.1 L 965.2 110.8 L 969.2 112.3 L 973.1 114.5 L 977.1 117.5 L 981.0 121.1 L 985.0 125.3 L 989.0 130.0 L 992.9 135.2 L 996.9 140.7 L 1000.8 146.5 L 1004.8 152.6 L 1008.7 158.7 L 1012.6 164.8 L 1016.6 171.0 L 1020.5 177.0 L 1024.5 182.8 L 1028.5 188.4 L 1032.4 193.7 L 1036.3 198.8 L 1040.3 203.5 L 1044.2 207.9 L 1048.2 211.9 L 1052.2 215.6 L 1056.1 218.9 L 1060.0 221.9 L 1064.0 224.5 L 1068.0 226.9 L 1071.9 228.9 L 1075.8 230.7 L 1079.8 232.3 L 1083.8 233.6 L 1087.7 234.7 L 1091.7 235.7 L 1095.6 236.5 L 1099.5 237.2 L 1103.5 237.7 L 1107.5 238.2 L 1111.4 238.6 L 1115.3 238.9 L 1119.3 239.1 L 1123.2 239.3 L 1127.2 239.5 L 1131.2 239.6 L 1135.1 239.7 L 1139.0 239.8 L 1143.0 239.8 L 1143.0 240.0 L 827.0 240.0 Z" fill="#fb923c" fill-opacity="0.22"/><path d="M 827.0 235.9 L 831.0 234.9 L 834.9 233.8 L 838.9 232.5 L 842.8 231.0 L 846.8 229.3 L 850.7 227.3 L 854.6 225.0 L 858.6 222.4 L 862.5 219.5 L 866.5 216.2 L 870.5 212.6 L 874.4 208.7 L 878.4 204.4 L 882.3 199.7 L 886.2 194.8 L 890.2 189.5 L 894.1 183.9 L 898.1 178.1 L 902.0 172.2 L 906.0 166.1 L 910.0 159.9 L 913.9 153.8 L 917.9 147.7 L 921.8 141.9 L 925.8 136.3 L 929.7 131.0 L 933.6 126.2 L 937.6 121.9 L 941.5 118.1 L 945.5 115.0 L 949.5 112.7 L 953.4 111.0 L 957.4 110.1 L 961.3 110.1 L 965.2 110.8 L 969.2 112.3 L 973.1 114.5 L 977.1 117.5 L 981.0 121.1 L 985.0 125.3 L 989.0 130.0 L 992.9 135.2 L 996.9 140.7 L 1000.8 146.5 L 1004.8 152.6 L 1008.7 158.7 L 1012.6 164.8 L 1016.6 171.0 L 1020.5 177.0 L 1024.5 182.8 L 1028.5 188.4 L 1032.4 193.7 L 1036.3 198.8 L 1040.3 203.5 L 1044.2 207.9 L 1048.2 211.9 L 1052.2 215.6 L 1056.1 218.9 L 1060.0 221.9 L 1064.0 224.5 L 1068.0 226.9 L 1071.9 228.9 L 1075.8 230.7 L 1079.8 232.3 L 1083.8 233.6 L 1087.7 234.7 L 1091.7 235.7 L 1095.6 236.5 L 1099.5 237.2 L 1103.5 237.7 L 1107.5 238.2 L 1111.4 238.6 L 1115.3 238.9 L 1119.3 239.1 L 1123.2 239.3 L 1127.2 239.5 L 1131.2 239.6 L 1135.1 239.7 L 1139.0 239.8 L 1143.0 239.8" fill="none" stroke="#fb923c" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 827.0 239.9 L 831.0 239.8 L 834.9 239.7 L 838.9 239.7 L 842.8 239.6 L 846.8 239.4 L 850.7 239.3 L 854.6 239.1 L 858.6 238.8 L 862.5 238.5 L 866.5 238.1 L 870.5 237.6 L 874.4 237.0 L 878.4 236.3 L 882.3 235.5 L 886.2 234.5 L 890.2 233.3 L 894.1 232.0 L 898.1 230.4 L 902.0 228.5 L 906.0 226.4 L 910.0 224.0 L 913.9 221.3 L 917.9 218.2 L 921.8 214.8 L 925.8 211.1 L 929.7 207.0 L 933.6 202.6 L 937.6 197.8 L 941.5 192.7 L 945.5 187.3 L 949.5 181.6 L 953.4 175.8 L 957.4 169.7 L 961.3 163.6 L 965.2 157.5 L 969.2 151.3 L 973.1 145.4 L 977.1 139.6 L 981.0 134.1 L 985.0 129.0 L 989.0 124.4 L 992.9 120.3 L 996.9 116.8 L 1000.8 114.0 L 1004.8 111.9 L 1008.7 110.6 L 1012.6 110.0 L 1016.6 110.3 L 1020.5 111.3 L 1024.5 113.1 L 1028.5 115.6 L 1032.4 118.8 L 1036.3 122.7 L 1040.3 127.1 L 1044.2 132.0 L 1048.2 137.4 L 1052.2 143.0 L 1056.1 148.9 L 1060.0 155.0 L 1064.0 161.2 L 1068.0 167.3 L 1071.9 173.4 L 1075.8 179.3 L 1079.8 185.1 L 1083.8 190.6 L 1087.7 195.8 L 1091.7 200.7 L 1095.6 205.3 L 1099.5 209.5 L 1103.5 213.4 L 1107.5 216.9 L 1111.4 220.1 L 1115.3 222.9 L 1119.3 225.5 L 1123.2 227.7 L 1127.2 229.7 L 1131.2 231.4 L 1135.1 232.8 L 1139.0 234.1 L 1143.0 235.1 L 1143.0 240.0 L 827.0 240.0 Z" fill="#38bdf8" fill-opacity="0.22"/><path d="M 827.0 239.9 L 831.0 239.8 L 834.9 239.7 L 838.9 239.7 L 842.8 239.6 L 846.8 239.4 L 850.7 239.3 L 854.6 239.1 L 858.6 238.8 L 862.5 238.5 L 866.5 238.1 L 870.5 237.6 L 874.4 237.0 L 878.4 236.3 L 882.3 235.5 L 886.2 234.5 L 890.2 233.3 L 894.1 232.0 L 898.1 230.4 L 902.0 228.5 L 906.0 226.4 L 910.0 224.0 L 913.9 221.3 L 917.9 218.2 L 921.8 214.8 L 925.8 211.1 L 929.7 207.0 L 933.6 202.6 L 937.6 197.8 L 941.5 192.7 L 945.5 187.3 L 949.5 181.6 L 953.4 175.8 L 957.4 169.7 L 961.3 163.6 L 965.2 157.5 L 969.2 151.3 L 973.1 145.4 L 977.1 139.6 L 981.0 134.1 L 985.0 129.0 L 989.0 124.4 L 992.9 120.3 L 996.9 116.8 L 1000.8 114.0 L 1004.8 111.9 L 1008.7 110.6 L 1012.6 110.0 L 1016.6 110.3 L 1020.5 111.3 L 1024.5 113.1 L 1028.5 115.6 L 1032.4 118.8 L 1036.3 122.7 L 1040.3 127.1 L 1044.2 132.0 L 1048.2 137.4 L 1052.2 143.0 L 1056.1 148.9 L 1060.0 155.0 L 1064.0 161.2 L 1068.0 167.3 L 1071.9 173.4 L 1075.8 179.3 L 1079.8 185.1 L 1083.8 190.6 L 1087.7 195.8 L 1091.7 200.7 L 1095.6 205.3 L 1099.5 209.5 L 1103.5 213.4 L 1107.5 216.9 L 1111.4 220.1 L 1115.3 222.9 L 1119.3 225.5 L 1123.2 227.7 L 1127.2 229.7 L 1131.2 231.4 L 1135.1 232.8 L 1139.0 234.1 L 1143.0 235.1" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Mean vertical markers -->
+    <line x1="959.7" y1="106" x2="959.7" y2="240" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/>
+    <line x1="1013.4" y1="106" x2="1013.4" y2="240" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/>
+    <text x="959.7" y="100" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#fb923c">77.4 kg</text>
+    <text x="1013.4" y="100" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#38bdf8">88.4 kg</text>
+    <!-- Legend -->
+    <rect x="836" y="254" width="11" height="9" rx="2" fill="#fb923c"/>
+    <text x="853" y="262" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#cbd5e1">Female (n = 4,221)</text>
+    <rect x="986" y="254" width="11" height="9" rx="2" fill="#38bdf8"/>
+    <text x="1003" y="262" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#cbd5e1">Male (n = 4,081)</text>
+    
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="324.5" rx="18" fill="none" stroke="#243a59" stroke-width="1.5"/>
+</svg>

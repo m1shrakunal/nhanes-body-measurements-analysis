@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 388" width="1200" height="388" role="img" aria-label="SVD PCA Scree Plot and Loadings">
+  <title>SVD PCA Scree Plot and Loadings</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="55%" stop-color="#0d192c"/>
+      <stop offset="100%" stop-color="#132138"/>
+    </linearGradient>
+    <linearGradient id="gMale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="gFemale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d55e00"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="gEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="gRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="gTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="glowMale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowFemale" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="386.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="388" fill="url(#bgGrad)"/>
+    
+    <circle cx="170" cy="70" r="200" fill="url(#glowEmerald)"/>
+    <circle cx="1010" cy="300" r="210" fill="url(#glowMale)"/>
+
+    <text x="40" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">From-Scratch SVD PCA (np.linalg.svd on 7 Measurements)</text>
+    <text x="40" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8">Two orthogonal axes explain ~86% of variance: PC1 = Overall Body Size · PC2 = Height/Frame vs. Girth</text>
+
+    <!-- Left Card -->
+    <rect x="34" y="80" width="554" height="286" rx="14" fill="#0b1728" fill-opacity="0.78" stroke="#223a5a" stroke-width="1.2"/>
+    <text x="52" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.9" fill="#cbd5e1">SCREE PLOT &amp; CUMULATIVE VARIANCE (%)</text>
+    <rect x="360" y="93" width="11" height="8" rx="2" fill="#fb923c"/>
+    <text x="376" y="101" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" fill="#cbd5e1">Female</text>
+    <rect x="428" y="93" width="11" height="8" rx="2" fill="#38bdf8"/>
+    <text x="444" y="101" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" fill="#cbd5e1">Male</text>
+    <line x1="68" y1="322.0" x2="556" y2="322.0" stroke="#1c2d47" stroke-width="1" stroke-dasharray="3 3"/><text x="62" y="326.0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.3" fill="#64748b">0%</text><line x1="68" y1="273.0" x2="556" y2="273.0" stroke="#1c2d47" stroke-width="1" stroke-dasharray="3 3"/><text x="62" y="277.0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.3" fill="#64748b">25%</text><line x1="68" y1="224.0" x2="556" y2="224.0" stroke="#1c2d47" stroke-width="1" stroke-dasharray="3 3"/><text x="62" y="228.0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.3" fill="#64748b">50%</text><line x1="68" y1="175.0" x2="556" y2="175.0" stroke="#1c2d47" stroke-width="1" stroke-dasharray="3 3"/><text x="62" y="179.0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.3" fill="#64748b">75%</text><line x1="68" y1="126.0" x2="556" y2="126.0" stroke="#1c2d47" stroke-width="1" stroke-dasharray="3 3"/><text x="62" y="130.0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.3" fill="#64748b">100%</text>
+    <rect x="87" y="205.3" width="15" height="116.7" rx="3" fill="#fb923c"/><rect x="106" y="204.5" width="15" height="117.5" rx="3" fill="#38bdf8"/><text x="104" y="338" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#cbd5e1">PC1</text><rect x="157" y="269.9" width="15" height="52.1" rx="3" fill="#fb923c"/><rect x="176" y="271.7" width="15" height="50.3" rx="3" fill="#38bdf8"/><text x="174" y="338" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#cbd5e1">PC2</text><rect x="227" y="309.8" width="15" height="12.2" rx="3" fill="#fb923c"/><rect x="246" y="308.9" width="15" height="13.1" rx="3" fill="#38bdf8"/><text x="244" y="338" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#cbd5e1">PC3</text><rect x="297" y="314.5" width="15" height="7.5" rx="3" fill="#fb923c"/><rect x="316" y="315.4" width="15" height="6.6" rx="3" fill="#38bdf8"/><text x="314" y="338" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#cbd5e1">PC4</text><rect x="367" y="317.8" width="15" height="4.2" rx="3" fill="#fb923c"/><rect x="386" y="316.5" width="15" height="5.5" rx="3" fill="#38bdf8"/><text x="384" y="338" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#cbd5e1">PC5</text><rect x="437" y="319.5" width="15" height="2.5" rx="3" fill="#fb923c"/><rect x="456" y="319.6" width="15" height="2.4" rx="3" fill="#38bdf8"/><text x="454" y="338" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#cbd5e1">PC6</text><rect x="507" y="321.2" width="15" height="0.8" rx="3" fill="#fb923c"/><rect x="526" y="321.3" width="15" height="0.7" rx="3" fill="#38bdf8"/><text x="524" y="338" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#cbd5e1">PC7</text>
+    <path d="M 104.0 205.3 L 174.0 153.1 L 244.0 141.0 L 314.0 133.5 L 384.0 129.3 L 454.0 126.8 L 524.0 126.0" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="4 2" opacity="0.9"/>
+    <path d="M 104.0 204.5 L 174.0 154.3 L 244.0 141.2 L 314.0 134.6 L 384.0 129.1 L 454.0 126.7 L 524.0 126.0" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.9"/>
+    <circle cx="104.0" cy="205.3" r="3.2" fill="#fb923c" stroke="#07111e" stroke-width="1.2"/><circle cx="104.0" cy="204.5" r="3.2" fill="#38bdf8" stroke="#07111e" stroke-width="1.2"/><circle cx="174.0" cy="153.1" r="3.2" fill="#fb923c" stroke="#07111e" stroke-width="1.2"/><circle cx="174.0" cy="154.3" r="3.2" fill="#38bdf8" stroke="#07111e" stroke-width="1.2"/><circle cx="244.0" cy="141.0" r="3.2" fill="#fb923c" stroke="#07111e" stroke-width="1.2"/><circle cx="244.0" cy="141.2" r="3.2" fill="#38bdf8" stroke="#07111e" stroke-width="1.2"/><circle cx="314.0" cy="133.5" r="3.2" fill="#fb923c" stroke="#07111e" stroke-width="1.2"/><circle cx="314.0" cy="134.6" r="3.2" fill="#38bdf8" stroke="#07111e" stroke-width="1.2"/><circle cx="384.0" cy="129.3" r="3.2" fill="#fb923c" stroke="#07111e" stroke-width="1.2"/><circle cx="384.0" cy="129.1" r="3.2" fill="#38bdf8" stroke="#07111e" stroke-width="1.2"/><circle cx="454.0" cy="126.8" r="3.2" fill="#fb923c" stroke="#07111e" stroke-width="1.2"/><circle cx="454.0" cy="126.7" r="3.2" fill="#38bdf8" stroke="#07111e" stroke-width="1.2"/><circle cx="524.0" cy="126.0" r="3.2" fill="#fb923c" stroke="#07111e" stroke-width="1.2"/><circle cx="524.0" cy="126.0" r="3.2" fill="#38bdf8" stroke="#07111e" stroke-width="1.2"/>
+    <rect x="216.0" y="187.1" width="182" height="26" rx="7" fill="#0f253c" stroke="#34d399" stroke-opacity="0.75" stroke-width="1"/><text x="307.0" y="204.1" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#34d399">2 PCs: 86.2% F · 85.6% M</text>
+    <text x="52" y="355" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#94a3b8">r(PC1, Weight): Female r = 0.9738 (ρ = 0.9748) · Male r = 0.9674 (ρ = 0.9666)</text>
+
+    <!-- Right Card -->
+    <rect x="610" y="80" width="556" height="286" rx="14" fill="#0b1728" fill-opacity="0.78" stroke="#223a5a" stroke-width="1.2"/>
+    <text x="630" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.9" fill="#cbd5e1">COMPONENT LOADINGS (STANDARDISED VARIABLES)</text>
+    <text x="822" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#34d399">PC1 · Body Size (+)</text>
+    <text x="1005" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#818cf8">PC2 · (−) Girth vs (+) Frame</text>
+    <line x1="780" y1="138" x2="780" y2="332" stroke="#475569" stroke-width="1.2"/><line x1="1005" y1="138" x2="1005" y2="332" stroke="#475569" stroke-width="1.2"/><text x="768" y="156" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#cbd5e1">Weight (kg)</text><rect x="780" y="145" width="78.7" height="6.5" rx="3" fill="#fb923c"/><rect x="780" y="153" width="77.9" height="6.5" rx="3" fill="#38bdf8"/><rect x="988.1" y="145" width="16.9" height="6.5" rx="3" fill="#fb923c"/><rect x="980.5" y="153" width="24.5" height="6.5" rx="3" fill="#38bdf8"/><text x="768" y="183" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#cbd5e1">Hip Circ.</text><rect x="780" y="172" width="74.8" height="6.5" rx="3" fill="#fb923c"/><rect x="780" y="180" width="73.5" height="6.5" rx="3" fill="#38bdf8"/><rect x="973.2" y="172" width="31.8" height="6.5" rx="3" fill="#fb923c"/><rect x="966.8" y="180" width="38.2" height="6.5" rx="3" fill="#38bdf8"/><text x="768" y="210" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#cbd5e1">Arm Circ.</text><rect x="780" y="199" width="72.5" height="6.5" rx="3" fill="#fb923c"/><rect x="780" y="207" width="70.1" height="6.5" rx="3" fill="#38bdf8"/><rect x="970.7" y="199" width="34.3" height="6.5" rx="3" fill="#fb923c"/><rect x="969.6" y="207" width="35.4" height="6.5" rx="3" fill="#38bdf8"/><text x="768" y="237" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#cbd5e1">Waist Circ.</text><rect x="780" y="226" width="71.7" height="6.5" rx="3" fill="#fb923c"/><rect x="780" y="234" width="68.2" height="6.5" rx="3" fill="#38bdf8"/><rect x="961.1" y="226" width="43.9" height="6.5" rx="3" fill="#fb923c"/><rect x="950.6" y="234" width="54.4" height="6.5" rx="3" fill="#38bdf8"/><text x="768" y="264" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#cbd5e1">Upper Arm Len.</text><rect x="780" y="253" width="55.9" height="6.5" rx="3" fill="#fb923c"/><rect x="780" y="261" width="52.8" height="6.5" rx="3" fill="#38bdf8"/><rect x="1005.0" y="253" width="61.6" height="6.5" rx="3" fill="#fb923c"/><rect x="1005.0" y="261" width="66.3" height="6.5" rx="3" fill="#38bdf8"/><text x="768" y="291" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#cbd5e1">Standing Height</text><rect x="780" y="280" width="36.5" height="6.5" rx="3" fill="#fb923c"/><rect x="780" y="288" width="46.7" height="6.5" rx="3" fill="#38bdf8"/><rect x="1005.0" y="280" width="96.4" height="6.5" rx="3" fill="#fb923c"/><rect x="1005.0" y="288" width="89.4" height="6.5" rx="3" fill="#38bdf8"/><text x="768" y="318" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#cbd5e1">Upper Leg Len.</text><rect x="780" y="307" width="24.2" height="6.5" rx="3" fill="#fb923c"/><rect x="780" y="315" width="34.9" height="6.5" rx="3" fill="#38bdf8"/><rect x="1005.0" y="307" width="98.7" height="6.5" rx="3" fill="#fb923c"/><rect x="1005.0" y="315" width="92.5" height="6.5" rx="3" fill="#38bdf8"/>
+    <text x="630" y="355" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#94a3b8">PC2 separates taller/longer-limbed frames (+0.54 to +0.60) from higher circumferences (−0.19 to −0.33).</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="386.5" rx="18" fill="none" stroke="#243a59" stroke-width="1.5"/>
+</svg>
