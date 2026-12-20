@@ -2,7 +2,7 @@
 
 An interactive **Streamlit** web application and reproducible **Jupyter** report comparing adult male and female body measurements from the U.S. CDC **NHANES 2017–March 2020 (pre-pandemic cycle)** dataset (`n = 4,081` males, `n = 4,221` females, aged 18+). Built from first principles with **NumPy**, **SciPy**, **Matplotlib**, **pandas**, and **Streamlit** (no `scikit-learn`), the project pairs statistical inference with leak-free `np.linalg.lstsq` regression and `np.linalg.svd` PCA.
 
-- **Live Demo:** `[Add your Streamlit Community Cloud URL here after deployment]`
+- **Live Demo:** [nhanes-body-measurements-analysis-dzq2cc7jgclkbrelv7ogsc.streamlit.app](https://nhanes-body-measurements-analysis-dzq2cc7jgclkbrelv7ogsc.streamlit.app/)
 - **Educational Demo Notice:** *Educational demo, not medical advice.*
 
 ---
